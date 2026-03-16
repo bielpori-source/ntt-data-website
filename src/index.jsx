@@ -27,11 +27,8 @@ const Layout = () => {
 
           <BrowserRouter>
             <Routes>
-              <Route
-                path="/"
-                element={<Editor />}
-              />
-              <Route path="/home" element={<Home />} />
+              <Route path="/" element={<Home />} />
+              <Route path="/editor" element={<Editor />} />
               <Route path="/about" element={<About />} />
               <Route path="/tutorials" element={<Tutorials />} />
               <Route path="/projects" element={<Projects />} />
